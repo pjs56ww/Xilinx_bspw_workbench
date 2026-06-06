@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bspw"
+version = "0.0.1"
+description = "XSA-to-BSP Workbench (Vitis-free) — Zynq-7000 standalone BSP header/config generator + golden diff"
+requires-python = ">=3.12"
+# 런타임 의존성 없음 (표준 라이브러리만). DECISIONS D-003.
+dependencies = []
+
+[project.scripts]
+bspw = "bspw.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bspw*"]
+
+# 참고: 설치 없이도 `python -m bspw ...`로 실행 가능.
+# 사내 환경에서 설치가 필요하면 오프라인 wheelhouse에서 `pip install -e .`.

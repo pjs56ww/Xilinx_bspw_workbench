@@ -1,0 +1,14 @@
+{
+  "board": "pynq_z2",
+  "target": "zynq7000",
+  "vivado_version": "2025.2",
+  "vitis_version": "2025.2",
+  "bsp_flow": "vitis_unified_sdt",
+  "golden_format": "sdt",
+  "os": "standalone",
+  "cpu": "ps7_cortexa9_0",
+  "created_by": "manual_vitis_export",
+  "created_at": "2026-06-06",
+  "xsa_source": "input/pynq_z2_test_v0_1.xsa",
+  "notes": "Baseline golden fixture for MVP (Vitis 2025.2 SDT 포맷, D-014). axi_gpio_1.ip2intc_irpt → IRQ_F2P[0] 직결 배선됨 (D-015), gic_id=61 golden 일치. 상세/최소구조는 notes.md."
+}

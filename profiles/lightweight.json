@@ -1,0 +1,19 @@
+{
+  "profile": "lightweight_uart_gpio",
+  "target": "zynq7000",
+  "cpu": "ps7_cortexa9_0",
+  "os": "standalone",
+  "include_drivers": ["uartps", "gpiops", "scugic"],
+  "exclude_drivers": ["lwip", "xilffs", "usbps"],
+  "options": {
+    "stdin": "ps7_uart_1",
+    "stdout": "ps7_uart_1",
+    "enable_assert": false,
+    "generate_examples": false,
+    "selftest": false,
+    "filesystem": false,
+    "network_stack": false,
+    "build": "release",
+    "linker_memory": "ps7_ddr_0"
+  }
+}

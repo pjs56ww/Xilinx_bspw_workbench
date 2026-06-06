@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# 워크스페이스 산출물 (생성물은 커밋하지 않음)
+workspace/
+*.zip
+
+# 에디터
+.vscode/
+.idea/
+
+# 사내 XSA/하드웨어 핸드오프 보호: 기본 무시.
+# 공개 보드(PYNQ-Z2 등)를 의도적으로 커밋하려면 `git add -f` 사용.
+*.xsa
+*.hwh
+*.bit

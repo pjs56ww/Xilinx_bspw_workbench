@@ -1,0 +1,12 @@
+# 기본: 텍스트는 repo에 LF로 정규화, 체크아웃 시 플랫폼에 맞게 변환 (결정성).
+* text=auto
+
+# golden 픽스처는 byte-exact로 보존한다.
+# Windows의 autocrlf가 EOL을 바꾸면 T11 golden byte-diff가 깨진다 (DECISIONS D-005).
+# golden/ 전체를 EOL 변환에서 제외.
+golden/** -text
+
+# 하드웨어/아카이브 바이너리 (명시적으로 binary 취급)
+*.xsa binary
+*.hwh binary
+*.bit binary

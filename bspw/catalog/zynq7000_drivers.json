@@ -1,0 +1,69 @@
+{
+  "_comment": "Zynq-7000 driver catalog 시드 (MVP). 포맷은 JSON (DECISIONS D-009). driver_version은 best-effort, 빈 문자열이면 unknown.",
+  "drivers": {
+    "processing_system7": {
+      "match": { "vlnv_contains": "processing_system7" },
+      "driver_name": null,
+      "driver_version": "",
+      "classification": "META_ONLY"
+    },
+    "ps7_cortexa9": {
+      "match": { "instance_prefix": "ps7_cortexa9" },
+      "driver_name": "cpu_cortexa9",
+      "driver_version": "",
+      "classification": "EMBEDDEDSW"
+    },
+    "ps7_ddr": {
+      "match": { "instance_prefix": "ps7_ddr" },
+      "driver_name": null,
+      "driver_version": "",
+      "classification": "META_ONLY"
+    },
+    "ps7_scugic": {
+      "match": { "instance_prefix": "ps7_scugic" },
+      "driver_name": "scugic",
+      "driver_version": "",
+      "config_struct": "XScuGic_Config",
+      "config_file": "xscugic_g.c",
+      "classification": "HAS_DRIVER"
+    },
+    "ps7_uart": {
+      "match": { "instance_prefix": "ps7_uart" },
+      "driver_name": "uartps",
+      "driver_version": "3.x",
+      "config_struct": "XUartPs_Config",
+      "config_file": "xuartps_g.c",
+      "classification": "HAS_DRIVER"
+    },
+    "ps7_gpio": {
+      "match": { "instance_prefix": "ps7_gpio" },
+      "driver_name": "gpiops",
+      "driver_version": "",
+      "config_struct": "XGpioPs_Config",
+      "config_file": "xgpiops_g.c",
+      "classification": "HAS_DRIVER"
+    },
+    "axi_gpio": {
+      "match": { "vlnv_contains": "axi_gpio" },
+      "driver_name": "gpio",
+      "driver_version": "4.x",
+      "config_struct": "XGpio_Config",
+      "config_file": "xgpio_g.c",
+      "classification": "HAS_DRIVER"
+    },
+    "axi_timer": {
+      "match": { "vlnv_contains": "axi_timer" },
+      "driver_name": "tmrctr",
+      "driver_version": "",
+      "config_struct": "XTmrCtr_Config",
+      "config_file": "xtmrctr_g.c",
+      "classification": "HAS_DRIVER"
+    },
+    "axi_bram_ctrl": {
+      "match": { "vlnv_contains": "axi_bram_ctrl" },
+      "driver_name": null,
+      "driver_version": "",
+      "classification": "META_ONLY"
+    }
+  }
+}

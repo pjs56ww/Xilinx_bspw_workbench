@@ -1,0 +1,2 @@
+source_instance,source_pin,controller,controller_port,gic_id,trigger
+axi_gpio_1,ip2intc_irpt,ps7_scugic_0,IRQ_F2P[0],61,LEVEL_HIGH

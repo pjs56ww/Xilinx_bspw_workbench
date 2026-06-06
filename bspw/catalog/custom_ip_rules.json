@@ -1,0 +1,4 @@
+{
+  "_comment": "사내 custom IP 규칙. zynq7000_drivers.json과 동일 스키마. 여기에 추가한 규칙이 우선 적용되도록 로더에서 병합한다(추후 구현). 사내 정보이므로 외부 AI로 반출 금지(ROLES.md §2).",
+  "drivers": {}
+}
