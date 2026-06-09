@@ -40,7 +40,8 @@
 
 ## 성공 기준 (PRD §13.7/§13.8)
 
-- **Tier A 매크로 100%** (DEVICE_ID, BASEADDR, HIGHADDR, interrupt ID, driver config entry, processor/DDR, stdin/stdout). 실패 시 M0 실패.
+- **Tier A 매크로 100%** (인스턴스 식별자, BASEADDR, HIGHADDR, interrupt ID, driver config entry, processor/DDR, stdin/stdout). 실패 시 M0 실패.
+  - **SDT 주의 (D-014/D-016)**: 2025.2 SDT golden엔 `DEVICE_ID`가 없다 → 인스턴스 식별은 `COMPATIBLE`+`reg`. interrupt ID는 절대 `gic_id`를 `XPAR_FABRIC_*_INTR = gic_id-32` / `interrupts = 0x40NN`로 정규화해 비교한다.
 - Tier B ≥ 95%, 차이는 `diff_report.md`에 설명.
 - Tier C는 참고 diff로만.
 - supported 주소/인터럽트 100% 일치.

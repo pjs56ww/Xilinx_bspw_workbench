@@ -72,7 +72,9 @@
   잠정: catalog/profiles를 JSON으로 시작(zero-dep). 사내 wheelhouse에 PyYAML이 있으면 YAML 전환 검토.
   → 확인 필요: 사내 환경에서 PyYAML 확보 가능 여부.
 
-- **D-010 | open | GIC ID 매핑 규칙.**
+- **D-010 | open (핵심 규약은 D-016에서 locked) | GIC ID 매핑 규칙.**
+  → **locked (D-016)**: `gic_id` 절대값 보관 · diff/emit 시 ±32 정규화 · 컨트롤러는 주소 `0xf8f01000`로 식별.
+  → **여전히 open**: `IRQ_F2P[1..15]`(특히 [8:15]→84–91) 실측 · trigger(LEVEL/EDGE) 인코딩 · 다단/부분범위 concat의 RIGHT offset.
   잠정: `IRQ_F2P[n]` → GIC SPI 매핑을 rule/catalog로 분리하고, 실제 숫자는 golden diff로 교차검증.
   PYNQ-Z2는 Zynq-7000 family이므로 시작 규칙은 `IRQ_F2P[7:0]→SPI 61–68`, `IRQ_F2P[15:8]→84–91`.
   **SDT 디코드 규칙(검증됨, D-014):** golden(2025.2 SDT)의 `interrupts` 값은 Zynq-7000에서 `0x40NN` 형태이며 `GIC_ID = 32 + (값 & 0xFF)`다.

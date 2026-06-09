@@ -39,8 +39,10 @@ tests/           # unittest
 
 ## 현재 상태
 
-마일스톤 **S0 → M0**. 다음 작업은 [`tasks/S0_interrupt_connectivity_spike.md`](tasks/S0_interrupt_connectivity_spike.md).
-대부분의 모듈은 의도된 스텁(`NotImplementedError`)이며, 지시서 순서대로 채워나간다.
+**S0 완료 ✅** (interrupt connectivity spike, 18/18 PASS). 현재 마일스톤 **M0** —
+다음 작업은 [`tasks/M0_mvp_slice.md`](tasks/M0_mvp_slice.md)의 **T1**(XSA 해제/인벤토리).
+나머지 M0 모듈은 의도된 스텁(`NotImplementedError`)이며, 지시서 순서대로 채워나간다.
+golden은 Vitis 2025.2 SDT 포맷이다 (DECISIONS D-014/D-016).
 
 ## 폐쇄망 주의
 
